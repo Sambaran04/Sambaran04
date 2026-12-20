@@ -1,7 +1,7 @@
 ![MasterHead](https://raw.githubusercontent.com/Sambaran04/Sambaran04/main/Profile%20Banner.png)
 
 <h1 align="center">Hi there, I'm SAMBARAN DAS 👋</h1>
-<h3 align="center">Machine Learning Engineer</h3>
+<h3 align="center">AI Engineer</h3>
 
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/60257288/169688266-0dba71e8-949d-4bc6-a048-0059ef1f994b.jpg">
 <p align="left"> 
@@ -9,9 +9,9 @@
 </p>
 
 - 🌱 I’m currently learning **MLOps**
-- 💬 Ask me about **Python, MySQL, Generative AI**
+- 💬 Ask me about **Python, MySQL, Generative AI, LLMs, Agentic AI**
 - 📫 How to reach me: **sambarandasmails@gmail.com**
-- ⚡ Fun fact: **I love to Travel**
+- ⚡ Fun fact: **I love to Travel and Trek**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
